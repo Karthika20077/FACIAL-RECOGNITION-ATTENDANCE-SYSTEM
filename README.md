@@ -3,7 +3,7 @@
 A smart and automated attendance system that uses **webcam-based facial recognition** to record attendance in real time.  
 This system is developed in **Java** with **JDBC** for database connectivity, making it efficient, accurate, and user-friendly.
 
----
+
 
 ## 🧠 Project Overview
 
@@ -11,7 +11,7 @@ The Facial Recognition Attendance System captures real-time images using a **web
 
 This solution helps eliminate manual attendance, reduce errors, and prevent proxy attendance.
 
----
+
 
 ## 💻 Technologies Used
 
@@ -22,7 +22,7 @@ This solution helps eliminate manual attendance, reduce errors, and prevent prox
 ✔ MySQL (Database)  
 ✔ IDE: NetBeans / Eclipse / IntelliJ
 
----
+
 
 ## 📁 Features
 
@@ -32,7 +32,7 @@ This solution helps eliminate manual attendance, reduce errors, and prevent prox
 - Simple GUI interface  
 - Secure database management with JDBC
 
----
+
 
 ## 📦 How It Works
 
@@ -50,7 +50,7 @@ This solution helps eliminate manual attendance, reduce errors, and prevent prox
 4. **Attendance Marking**
    - Automatically record attendance in DB with date & time
 
----
+
 
 ## 📌 Installation Steps
 
